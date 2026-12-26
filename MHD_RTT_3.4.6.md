@@ -1,0 +1,7 @@
+# Debug RTT — Pops Controller 3.4.6
+W Ustawienia → Debug RTT nacisnąć Uruchom test RTT dwa razy (potwierdzenie). Tylko na postoju.
+Test wykonuje standardowe odczyty ROM, aktywnego slotu i trybu klap oraz pojedynczy test monitora MHD z oficjalnego MG1.adx. Wymaga ROM 5C64, potwierdzenia, widocznej strony, odczytu prędkości 0 km/h bezpośrednio przed próbą. Nie wysyła dowolnych poleceń, nie otwiera sesji programowania, nie zapisuje tabel ani mapy.
+Odpowiedź, czas, kody odmowy i ograniczony zapis ramek z próby monitora zapisują się w mhd-rtt-debug.json i raporcie m3-suite-status.json. Pobranie: lokalny adres i port 8471 podany na ekranie Debug RTT, sekcja Pops Controller, raport diagnostyczny. Wymagany dotychczasowy komponent m3-suite-diagnostics. Raport nie jest pełnym przechwyceniem komunikacji MHD na telefonie.
+Poprawna odpowiedź monitora potwierdza wyłącznie dostępność monitora, nie dostęp do długości i intensywności popsów. Sterownik i jego kalibracja nie są modyfikowane przez test. Test może zostać odrzucony przez TASU lub DME.
+Źródło: https://github.com/dmacpro91/BMW-XDFs/tree/master/Real%20time%20tuning (MG1.adx, SHA256 4b16e55da6c1443e8281d3fe8a2e6bce7ef7804afeb5ae5de99b863b5b14ec1b).
+Testy lokalne: symulowane odpowiedzi DME; poprawny monitor, skrócona odpowiedź, NRC, zablokowanie przy ruchu, zablokowanie bez widoczności i potwierdzenia, trwały raport. Brak testu na fizycznym samochodzie.
