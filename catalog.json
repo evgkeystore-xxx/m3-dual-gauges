@@ -30,9 +30,9 @@
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.6",
+      "version": "3.4.8",
       "title": "Pops Controller",
-      "description": "Pops Controller: MHD MultiMap, klapy i eksperymentalny test monitora RTT MG1.adx w ustawieniach. Bez flashowania i zapisu kalibracji.",
+      "description": "Pops Controller: bezpośredni wybór MHD MultiMap, odczyt mapy w tle, raport RTT na ekranie. Bez flashowania i zapisu kalibracji.",
       "mguHmi": [
         "ID8"
       ],
@@ -49,10 +49,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.6.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.6.tgz",
-        "size": 4394872,
-        "sha256": "fb8ce1b2d4aa171353039ca508dad882f1bca81df3ad6dc7a033e52913cc817d"
+        "name": "ks_pops_controller@3.4.8.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.8.tgz",
+        "size": 4388693,
+        "sha256": "c84b35b3a2a8d50b456e31611dfabe47b1ea1ec6327b2860f92092b8c541f743"
       }
     },
     {
