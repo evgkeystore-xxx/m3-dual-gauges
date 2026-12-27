@@ -1,8 +1,8 @@
 {
   "id": "ks_pops_controller",
-  "version": "3.4.8",
+  "version": "3.4.12",
   "title": "Pops Controller",
-  "description": "Pops Controller: bezpośredni wybór MHD MultiMap, odczyt mapy w tle, raport RTT na ekranie. Bez flashowania i zapisu kalibracji.",
+  "description": "Pops Controller: MHD MultiMap, osobne próbki RTT dla 4 map, diagnostyka odbiornika kamery.",
   "mguHmi": [
     "ID8"
   ],
