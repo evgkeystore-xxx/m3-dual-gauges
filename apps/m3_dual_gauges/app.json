@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.7.6",
+  "version": "0.8.0",
   "title": "M3 Dual Gauges",
-  "description": "Wspolny zgodny renderer; rzeczywiste odczyty, pelna diagnostyka i oznaczone DEMO po braku danych. Bez flash/przelaczania map.",
+  "description": "M3 Dual Gauges: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
   "mguHmi": [
     "ID8"
   ],
