@@ -1,0 +1,6 @@
+# Pops Controller 3.4.14
+- Nowy ekran klap z trzema dużymi kartami i skrótem „Klapy wydechu” na ekranie map. Jedno dotknięcie, potwierdzenie trybu na podstawie odpowiedzi DME; sygnał PWM osobno.
+- Dotychczasowe polecenie MHD klap bez dodatkowego lokalnego warunku postoju; wymagana potwierdzona rodzina ROM, świeże dotknięcie i widoczna aplikacja. Fabryczne ograniczenia DME pozostają. MHD On The Fly Exhaust Flap Control: https://mhdtuning.com/products/mhd-super-license-for-s58
+- RTT: kompletna buforowana klatka renderowana cyklicznie jak na głównym ekranie; bez ponownego tworzenia grafiki, gdy raport się nie zmienia. Chroniona kolejka renderera, obsługa krótkich ramek TICK/READY/TOUCH/STATS, diagnostyka ostatniego ticka i klatki. Test RTT jednym dotknięciem, odczyt wyłącznie na postoju. Raport nadal w trzech kolumnach. 
+- Test lokalny: grafika ekranów, 4 profile i DLG=NO, 1000 wysłań jednej buforowanej klatki, przejścia, krótka ramka renderera, jedno kliknięcie klap i blokada duplikatów, uprawnienia polecenia przy prędkości 90 km/h w symulatorze, timeout RTT i stary raport.
+- Nie zmieniono BIN, Flame Mode, protokołu zapisu kalibracji, kamery ani innych aplikacji. Brak potwierdzonego odczytu Base/Sport. Brak samochodu do testu; przyczyna utraty warstwy niepotwierdzona bez logów MGU.

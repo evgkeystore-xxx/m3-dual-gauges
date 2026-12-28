@@ -30,9 +30,9 @@
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.13",
+      "version": "3.4.14",
       "title": "Pops Controller",
-      "description": "Pops Controller: MHD MultiMap, kolorowe suwaki Base/Sport, stabilizowany Debug RTT.",
+      "description": "Pops Controller: MHD MultiMap, klapy jednym dotknięciem, stabilizacja renderowania RTT.",
       "mguHmi": [
         "ID8"
       ],
@@ -49,10 +49,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.13.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.13.tgz",
-        "size": 4396471,
-        "sha256": "352061ee70c7d8df5aff69a19a7351cc8c6ed230bb0499283d7cb91ccce6d273"
+        "name": "ks_pops_controller@3.4.14.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.14.tgz",
+        "size": 4396954,
+        "sha256": "0fa41eeee9c8da045016e617099f9b73352f0ccd2cda4165089f2151bf4caa52"
       }
     },
     {
