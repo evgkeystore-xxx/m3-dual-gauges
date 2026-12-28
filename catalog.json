@@ -30,9 +30,9 @@
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.12",
+      "version": "3.4.13",
       "title": "Pops Controller",
-      "description": "Pops Controller: MHD MultiMap, osobne próbki RTT dla 4 map, diagnostyka odbiornika kamery.",
+      "description": "Pops Controller: MHD MultiMap, kolorowe suwaki Base/Sport, stabilizowany Debug RTT.",
       "mguHmi": [
         "ID8"
       ],
@@ -49,10 +49,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.12.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.12.tgz",
-        "size": 4379356,
-        "sha256": "b006e8f8cacad88fc1a549c1054075ba1d6f909171d940fe710f14c3b05c915b"
+        "name": "ks_pops_controller@3.4.13.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.13.tgz",
+        "size": 4396471,
+        "sha256": "352061ee70c7d8df5aff69a19a7351cc8c6ed230bb0499283d7cb91ccce6d273"
       }
     },
     {
