@@ -3,9 +3,9 @@
   "components": [
     {
       "id": "m3_dual_gauges",
-      "version": "0.8.0",
-      "title": "M3 Dual Gauges",
-      "description": "M3 Dual Gauges: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
+      "version": "0.8.4",
+      "title": "Virtual Screens",
+      "description": "Virtual Screens: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
       "mguHmi": [
         "ID8"
       ],
@@ -22,17 +22,17 @@
       "build": "unit",
       "icon": "apps/m3_dual_gauges/icon.png",
       "artifact": {
-        "name": "m3_dual_gauges@0.8.0.tgz",
-        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.8.0.tgz",
-        "size": 2594138,
-        "sha256": "f1955ccd5fe55a08c0ed8ccfe1faf35600a2bf797f049de2d5798a44a4cf9be7"
+        "name": "m3_dual_gauges@0.8.4.tgz",
+        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.8.4.tgz",
+        "size": 2811437,
+        "sha256": "a437de6d1a1b12d9adec649419507d6116cbc55c1914d4357da3cd235b02d7fa"
       }
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.14",
+      "version": "3.4.19",
       "title": "Pops Controller",
-      "description": "Pops Controller: MHD MultiMap, klapy jednym dotknięciem, stabilizacja renderowania RTT.",
+      "description": "Pops Controller: nowe logo, menu klap 3D i diagnostyka RTT / kamery.",
       "mguHmi": [
         "ID8"
       ],
@@ -49,37 +49,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.14.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.14.tgz",
-        "size": 4396954,
-        "sha256": "0fa41eeee9c8da045016e617099f9b73352f0ccd2cda4165089f2151bf4caa52"
-      }
-    },
-    {
-      "id": "ks_m3_cockpit",
-      "version": "1.4.6",
-      "title": "M3 Cockpit Studio",
-      "description": "Wspolny zgodny renderer; rzeczywiste odczyty, pelna diagnostyka i oznaczone DEMO po braku danych. Bez flash/przelaczania map.",
-      "mguHmi": [
-        "ID8"
-      ],
-      "needs": [
-        "renderer"
-      ],
-      "requires": {
-        "mgu-deploy": "0.7.5",
-        "mgu-render": "0.6.21",
-        "m3-suite-diagnostics": "1.0.0"
-      },
-      "uninstallable": true,
-      "kind": "app",
-      "build": "unit",
-      "icon": "apps/ks_m3_cockpit/icon.png",
-      "artifact": {
-        "name": "ks_m3_cockpit@1.4.6.tgz",
-        "url": "apps/ks_m3_cockpit/ks_m3_cockpit@1.4.6.tgz",
-        "size": 1844851,
-        "sha256": "3f92445c58ec6f6a15f82252ee57017091f5c7ef9b18d1508d2d1704f2ce454a"
+        "name": "ks_pops_controller@3.4.19.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.19.tgz",
+        "size": 5354672,
+        "sha256": "1114e61f72d268ca57c44dca27ec61d3a5f2c6144895c618a4d526f351d72e11"
       }
     },
     {

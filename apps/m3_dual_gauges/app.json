@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.8.0",
-  "title": "M3 Dual Gauges",
-  "description": "M3 Dual Gauges: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
+  "version": "0.8.4",
+  "title": "Virtual Screens",
+  "description": "Virtual Screens: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
   "mguHmi": [
     "ID8"
   ],

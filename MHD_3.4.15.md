@@ -1,0 +1,11 @@
+# Pops Controller 3.4.15 — 29.12.2026
+- Całkowicie nowe menu klap: trzy własne ilustracje 3D, aktywny tryb z potwierdzenia MHD, jedno dotknięcie, wskaźnik oczekiwania, oddzielny PWM. Grafika przedstawia tryb, nie zmierzony kąt.
+- DME 64FD 00 00 oznacza 0% PWM; stan mechaniczny nieokreślony. Nie mapujemy 0% PWM na zamknięcie, ani 90% PWM na 90% otwarcia.
+- Kamera: oddzielne odczyty lokalnych śladów instalacji aplikacji OAP, playera, odbiornika i logu autostartu. Widoczność pliku nie oznacza uruchomionej usługi ani dostępności strumienia. Instrukcja uruchomienia na ekranie.
+- Store: zaktualizuj Deploy tool i Store; źródło IterioDev/car-apps, Tags; Drive Recorder (aplikacja) i Drive Recorder player (narzędzie). Restart na postoju i odczekaj 3–5 min w Store. Player nie ma własnego kafelka. Jeżeli nadal brak aplikacji, zrób zdjęcie obu pozycji Installed.
+- Weryfikacja dokumentacji: https://github.com/IterioDev/car-apps ; https://github.com/robertnisipeanu/mgu-store/issues/366 ; https://mhdtuning.com/products/mhd-super-license-for-s58 .
+- Nie dodano eksperymentalnych komend aktywujących kamerę, zmieniających kodowanie lub kalibrację. Brak potwierdzonego strumienia kamery tylnej w Pops Controller.
+- RTT: raport 5 kolumn, ponowne rysowanie tylko przy zmianie treści lub połączenia. 36 B monitor nie zawiera Base/Sport. Podręcznik MHD wymienia czasy w Flash Options; wartości z ostatniej znanej konfiguracji pozostają na kolorowych suwakach, DLG=NO, bez pozorowanego zapisu.
+- Diagnostyka na postoju. Zmiana map i klap zachowuje dotychczasowe komendy oraz weryfikację.
+- Test lokalny: render wszystkich stron, przyciski klap, nawigacja instrukcji, 5 kolumn raportu, interpretacja sygnałów PWM i błędów dostępu do plików. Fizyczne ID8 nie było dostępne do testu.
+- Dual Gauges 0.8.0, Cockpit Studio i inne pakiety pozostają bez zmian.
