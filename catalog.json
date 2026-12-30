@@ -3,9 +3,9 @@
   "components": [
     {
       "id": "m3_dual_gauges",
-      "version": "0.9.0",
+      "version": "0.9.4",
       "title": "Virtual Screens",
-      "description": "Virtual Screens: Dodatkowe, 18 grafiki LIVE, odwracalny test map/widget ID8.",
+      "description": "Virtual Screens: M Drivetrain, rzeczywiste odczyty napędu i wykres 30 sekund.",
       "mguHmi": [
         "ID8"
       ],
@@ -15,24 +15,26 @@
       "requires": {
         "mgu-deploy": "0.7.5",
         "mgu-render": "0.6.21",
-        "m3-suite-diagnostics": "1.0.0"
+        "m3-suite-diagnostics": "1.0.0",
+        "cluster-render": "0.11.8",
+        "m3-virtual-widget": "1.0.0"
       },
       "uninstallable": true,
       "kind": "app",
       "build": "unit",
       "icon": "apps/m3_dual_gauges/icon.png",
       "artifact": {
-        "name": "m3_dual_gauges@0.9.0.tgz",
-        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.0.tgz",
-        "size": 5429523,
-        "sha256": "8b6f25c7722a695a3ee5a447ba9f6fa49a445f8f0f495fbac2e6e68989f86474"
+        "name": "m3_dual_gauges@0.9.4.tgz",
+        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.4.tgz",
+        "size": 5434305,
+        "sha256": "7fc0ee506b2bf10a2b805c8b5e9f5e302748a98e5a289fdd28828fde72838d40"
       }
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.25",
+      "version": "3.4.28",
       "title": "Pops Controller",
-      "description": "Pops Controller: własny odbiornik tylnego obrazu LIVE MGVF, diagnostyka źródła i zachowane funkcje RTT oraz Auto klap.",
+      "description": "Pops Controller: kamera RTSP H.264, konfiguracja adresu i odbiornik Intel Media SDK.",
       "mguHmi": [
         "ID8"
       ],
@@ -42,18 +44,22 @@
       "requires": {
         "mgu-deploy": "0.7.5",
         "mgu-render": "0.6.21",
-        "m3-suite-diagnostics": "1.0.0"
+        "m3-suite-diagnostics": "1.0.0",
+        "m3-camera-bridge": "1.0.0",
+        "rtsp-viewer": "0.1.21",
+        "mgu-uplink": "0.7.0"
       },
       "uninstallable": true,
       "kind": "app",
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.25.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.25.tgz",
-        "size": 5457835,
-        "sha256": "e6c93c08523437533f7e6a1e45b9e52103c412369cdd59a50bcde3fe5da0173a"
-      }
+        "name": "ks_pops_controller@3.4.28.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.28.tgz",
+        "size": 5461671,
+        "sha256": "460e91fe136241d40c57af6ad2a7b0e7b5a50b278462141d9a4ebc3e6026dcda"
+      },
+      "mguInternet": true
     },
     {
       "id": "m3-suite-diagnostics",
@@ -72,6 +78,222 @@
         "size": 5471,
         "sha256": "ce156fe24668513eaacc4b7ba814e4a0108f08768fb2c379e873d5ad3c184bad"
       }
+    },
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "title": "Cluster renderer",
+      "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget",
+      "version": "0.11.8",
+      "artifact": {
+        "name": "cluster-render@0.11.8.tgz",
+        "url": "packages/cluster-render@0.11.8.tgz",
+        "size": 1209155,
+        "sha256": "4d95e0bb3ab99484125a48a2a26bc2c3d69b6b5550221427707f3a75bebe5afd"
+      },
+      "requires": {
+        "mgu-deploy": "0.4.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "texts": {
+        "ar": {
+          "title": "عارض لوحة العدادات",
+          "description": "يرسم طبقات جميع التطبيقات على لوحة العدادات وشاشة HUD، مع مشاركة خانات العرض وحصة رفع واحدة"
+        },
+        "cs": {
+          "title": "Renderer přístrojového štítu",
+          "description": "Kreslí vrstvy všech aplikací na přístrojový štít a HUD a sdílí přitom pozice na displeji a jeden společný rozpočet nahrávání"
+        },
+        "da": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle apps' lag på instrumentpanelet og HUD'en og deler visningspladserne og ét fælles uploadbudget"
+        },
+        "de": {
+          "title": "Kombi-Renderer",
+          "description": "Zeichnet die Ebenen aller Apps im Kombiinstrument und im HUD und teilt dabei die Anzeigeplätze und ein gemeinsames Upload-Budget auf"
+        },
+        "el": {
+          "title": "Μηχανή απόδοσης πίνακα οργάνων",
+          "description": "Σχεδιάζει τα επίπεδα όλων των εφαρμογών στον πίνακα οργάνων και στο HUD, μοιράζοντας τις θέσεις της οθόνης και ένα κοινό όριο μεταφόρτωσης"
+        },
+        "es-US": {
+          "title": "Renderizador del tablero",
+          "description": "Dibuja las capas de todas las apps en el tablero de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "es": {
+          "title": "Renderizador del cuadro",
+          "description": "Dibuja las capas de todas las apps en el cuadro de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "fi": {
+          "title": "Mittariston piirtäjä",
+          "description": "Piirtää kaikkien sovellusten tasot mittaristoon ja HUD-näyttöön ja jakaa näyttöpaikat ja yhteisen latausbudjetin"
+        },
+        "fr-CA": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "fr": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "he": {
+          "title": "מנוע התצוגה של לוח המחוונים",
+          "description": "מצייר את השכבות של כל האפליקציות בלוח המחוונים וב-HUD, תוך שיתוף משבצות התצוגה ומכסת העלאה אחת"
+        },
+        "hu": {
+          "title": "Műszerfal-megjelenítő",
+          "description": "Minden alkalmazás rétegeit megjeleníti a műszerfalon és a HUD-on, közösen használva a megjelenítési helyeket és egyetlen feltöltési keretet"
+        },
+        "id": {
+          "title": "Perender panel instrumen",
+          "description": "Menggambar lapisan setiap aplikasi di panel instrumen dan HUD, berbagi slot layar dan satu kuota unggahan"
+        },
+        "it": {
+          "title": "Renderer del quadro",
+          "description": "Disegna i livelli di tutte le app sul quadro strumenti e sull'HUD, condividendo gli slot di visualizzazione e un unico budget di trasferimento"
+        },
+        "ja": {
+          "title": "メーターレンダラー",
+          "description": "すべてのアプリのレイヤーをメーターとHUDに描画し、表示スロットと共通のアップロード枠を共有します"
+        },
+        "ko": {
+          "title": "계기판 렌더러",
+          "description": "모든 앱의 레이어를 계기판과 HUD에 그리며, 디스플레이 슬롯과 하나의 업로드 예산을 공유합니다"
+        },
+        "nb": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle appers lag i instrumentpanelet og på HUD-en og deler visningsplassene og ett felles opplastingsbudsjett"
+        },
+        "nl": {
+          "title": "Instrumentpaneel-renderer",
+          "description": "Tekent de lagen van alle apps op het instrumentpaneel en de HUD en verdeelt de weergaveplaatsen en één gedeeld uploadbudget"
+        },
+        "pl": {
+          "title": "Renderer zestawu wskaźników",
+          "description": "Rysuje warstwy wszystkich aplikacji na zestawie wskaźników i wyświetlaczu HUD, dzieląc miejsca na ekranie i jeden wspólny budżet przesyłania"
+        },
+        "pt-BR": {
+          "title": "Renderizador do painel",
+          "description": "Desenha as camadas de todos os apps no painel de instrumentos e no HUD, compartilhando as posições da tela e um único orçamento de envio"
+        },
+        "pt": {
+          "title": "Renderizador do quadrante",
+          "description": "Desenha as camadas de todas as apps no quadrante de instrumentos e no HUD, partilhando as posições do ecrã e um único orçamento de carregamento"
+        },
+        "ro": {
+          "title": "Randare bord",
+          "description": "Desenează straturile tuturor aplicațiilor pe bordul digital și pe HUD, împărțind pozițiile de afișare și un singur buget de transfer"
+        },
+        "ru": {
+          "title": "Рендерер приборной панели",
+          "description": "Отрисовывает слои всех приложений на приборной панели и HUD, распределяя места на экране и общий лимит загрузки"
+        },
+        "sk": {
+          "title": "Vykresľovanie prístrojovej dosky",
+          "description": "Vykresľuje vrstvy všetkých aplikácií na prístrojovej doske a HUD, so spoločnými zobrazovacími pozíciami a jedným spoločným limitom prenosu"
+        },
+        "sl": {
+          "title": "Izris na armaturi",
+          "description": "Izriše plasti vseh aplikacij na armaturni plošči in HUD ter si deli mesta prikaza in en skupni proračun prenosa"
+        },
+        "sv": {
+          "title": "Kombiinstrumentets renderare",
+          "description": "Ritar alla appars lager i kombiinstrumentet och på HUD:en och delar på visningsplatserna och en gemensam uppladdningsbudget"
+        },
+        "th": {
+          "title": "ตัวเรนเดอร์หน้าปัด",
+          "description": "วาดเลเยอร์ของทุกแอปบนหน้าปัดและ HUD โดยใช้ช่องแสดงผลและโควตาการอัปโหลดร่วมกัน"
+        },
+        "tr": {
+          "title": "Gösterge oluşturucu",
+          "description": "Tüm uygulamaların katmanlarını gösterge panelinde ve HUD'da çizer; ekran yuvalarını ve tek bir aktarım bütçesini paylaşır"
+        },
+        "uk": {
+          "title": "Рендерер панелі приладів",
+          "description": "Відображає шари всіх програм на панелі приладів і HUD, розподіляючи місця на екрані та спільний ліміт завантаження"
+        },
+        "vi": {
+          "title": "Trình hiển thị bảng đồng hồ",
+          "description": "Vẽ các lớp của mọi ứng dụng trên bảng đồng hồ và HUD, dùng chung các vị trí hiển thị và một hạn mức tải lên"
+        },
+        "zh-CN": {
+          "title": "仪表盘渲染器",
+          "description": "在仪表盘和 HUD 上绘制所有应用的图层，共享显示槽位和同一上传额度"
+        },
+        "zh-TW": {
+          "title": "儀表板繪製器",
+          "description": "在儀表板與 HUD 上繪製所有應用程式的圖層，共用顯示欄位與同一份上傳額度"
+        }
+      },
+      "highest": "0.11.8"
+    },
+    {
+      "id": "m3-virtual-widget",
+      "kind": "tool",
+      "version": "1.0.0",
+      "title": "Virtual Screens - widget KOMBI",
+      "description": "Dedykowany widget licznika ID8. Bez wymuszania fokusu ani zmiany fabrycznych kontrolek.",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "cluster-render": "0.11.8"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "m3-virtual-widget@1.0.0.tgz",
+        "url": "packages/m3-virtual-widget@1.0.0.tgz",
+        "size": 642,
+        "sha256": "09b8f7489c892990d4d4594822905699da513ba4d72d96f1c452963abf92b2d9"
+      }
+    },
+    {
+      "id": "m3-camera-bridge",
+      "kind": "tool",
+      "version": "1.0.0",
+      "title": "Pops Camera Bridge",
+      "description": "Wejście autoryzowanych klatek I420 z dekodera. Nie zmienia dostępu do kamery BMW.",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.5"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "m3-camera-bridge@1.0.0.tgz",
+        "url": "packages/m3-camera-bridge@1.0.0.tgz",
+        "size": 1395,
+        "sha256": "07613e7012b73ee37c4fd82e0d0e64109cfe72c6d1b1d212b5519d70c747d409"
+      }
+    },
+    {
+      "id": "rtsp-viewer",
+      "kind": "tool",
+      "title": "RTSP Camera Receiver",
+      "description": "Native RTSP/RTP H.264 receiver using the MGU Intel Media SDK; no FFmpeg dependency.",
+      "version": "0.1.21",
+      "artifact": {
+        "size": 470379,
+        "url": "packages/rtsp-viewer@0.1.21.tgz",
+        "sha256": "c6fdbba2a142a993a3503f09448ede0339b7a81afaf626534ce9c4d47be99c0c",
+        "name": "rtsp-viewer@0.1.21.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.6.11"
+      },
+      "mguNeeds": [
+        "renderer"
+      ],
+      "sha256": "c6fdbba2a142a993a3503f09448ede0339b7a81afaf626534ce9c4d47be99c0c"
     }
   ]
 }

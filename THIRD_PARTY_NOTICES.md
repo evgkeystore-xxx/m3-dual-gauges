@@ -33,3 +33,5 @@ Upstream locations:
 - https://github.com/IterioDev/car-apps
 - https://github.com/cauliflowermossgrape/idrive7-apps
 - https://github.com/robertnisipeanu/mgu-store
+
+RTSP Camera Receiver 0.1.21 (dapharsyde/iDrive8-RTSP), GPL-3.0-or-later; original binary and corresponding uploaded source under third-party/rtsp-viewer-0.1.21-source. Pops RTSP socket client is independently implemented.

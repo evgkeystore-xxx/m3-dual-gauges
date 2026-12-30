@@ -21,6 +21,22 @@
     {
       "id": "m3-suite-diagnostics",
       "path": "tools/m3-suite-diagnostics"
+    },
+    {
+      "id": "cluster-render",
+      "path": "tools/cluster-render"
+    },
+    {
+      "id": "m3-virtual-widget",
+      "path": "tools/m3-virtual-widget"
+    },
+    {
+      "id": "m3-camera-bridge",
+      "path": "tools/m3-camera-bridge"
+    },
+    {
+      "id": "rtsp-viewer",
+      "path": "tools/rtsp-viewer"
     }
   ]
 }

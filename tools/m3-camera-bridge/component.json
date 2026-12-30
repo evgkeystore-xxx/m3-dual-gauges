@@ -1,0 +1,27 @@
+{
+  "id": "m3-camera-bridge",
+  "kind": "tool",
+  "version": "1.0.0",
+  "title": "Pops Camera Bridge",
+  "description": "Wejście autoryzowanych klatek I420 z dekodera. Nie zmienia dostępu do kamery BMW.",
+  "mguHmi": [
+    "ID8"
+  ],
+  "requires": {
+    "mgu-deploy": "0.7.5"
+  },
+  "uninstallable": true,
+  "files": [
+    {
+      "path": "rear-live.js",
+      "mode": "0644",
+      "from": "rear-live.js"
+    }
+  ],
+  "units": [],
+  "enable": [],
+  "recmgr": [
+    "m3-camera-bridge"
+  ],
+  "restart": []
+}

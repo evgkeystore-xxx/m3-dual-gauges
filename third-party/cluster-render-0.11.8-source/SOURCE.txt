@@ -1,0 +1,3 @@
+https://github.com/robertnisipeanu/idrive-apps
+Commit 8a1842e370d435195004c6c781c17611a5e21576
+Source supplied by user and matched to official catalog. GPL-3.0-or-later / MPL-2.0 notices included.

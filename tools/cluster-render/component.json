@@ -1,0 +1,75 @@
+{
+  "id": "cluster-render",
+  "kind": "tool",
+  "version": "0.11.8",
+  "title": "Cluster renderer",
+  "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget",
+  "files": [
+    {
+      "path": "cluster-render",
+      "mode": "0755",
+      "sha256": "fd80bfc4b1745b437421fa7993db218b206619dd8b7559ab88394ea40c754832",
+      "from": "files/cluster-render"
+    },
+    {
+      "path": "cluster-render-idrive7",
+      "mode": "0755",
+      "sha256": "d5939a1eb7fc826c4eead91461c449cde86815852ddcfb7e6a7489682d9c5906",
+      "from": "files/cluster-render-idrive7"
+    },
+    {
+      "path": "cluster-render-idrive8",
+      "mode": "0755",
+      "sha256": "5066eeaeafdfc7bb84fa30c654bb2971639cff91f7cd23adf48ce60b69d475bd",
+      "from": "files/cluster-render-idrive8"
+    },
+    {
+      "path": "cluster-render.conf",
+      "mode": "0644",
+      "sha256": "fd4b8ce04726eb1c48ce0a9ec82561b08e925b15bc1b37601a6ca44b733803f8",
+      "from": "files/cluster-render.conf"
+    },
+    {
+      "path": "cluster_render_client.js",
+      "mode": "0644",
+      "sha256": "58fd8ebd07505870675b51437efa3575f629d74fcf190156662ce8b6721c2c61",
+      "from": "files/cluster_render_client.js"
+    },
+    {
+      "path": "cluster_render_text.js",
+      "mode": "0644",
+      "sha256": "dc159624c4265f26c54fd92e69c892a4cfdf6c508b3dd1a16a49284f1cd02426",
+      "from": "files/cluster_render_text.js"
+    }
+  ],
+  "units": [
+    {
+      "name": "cluster-render.socket",
+      "from": "units/cluster-render.socket"
+    },
+    {
+      "name": "cluster-render.service",
+      "from": "units/cluster-render.service"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "cluster-render.socket",
+      "target": "sockets.target"
+    }
+  ],
+  "recmgr": [
+    "cluster-render"
+  ],
+  "restart": [
+    "cluster-render.service"
+  ],
+  "mguHmi": [
+    "ID7",
+    "ID8"
+  ],
+  "requires": {
+    "mgu-deploy": "0.4.0"
+  },
+  "uninstallable": true
+}

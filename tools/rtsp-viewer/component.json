@@ -1,0 +1,52 @@
+{
+  "id": "rtsp-viewer",
+  "kind": "tool",
+  "version": "0.1.21",
+  "title": "RTSP Camera Receiver",
+  "description": "Native RTSP/RTP H.264 receiver using the MGU Intel Media SDK; no FFmpeg dependency.",
+  "files": [
+    {
+      "path": "rtsp-viewer",
+      "mode": "0755",
+      "sha256": "f956979024f6e5e46a58b332fdb19288bbe67708979ede9d4d035025b58a9942",
+      "from": "files/rtsp-viewer"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "0644",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "from": "files/LICENSE"
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES",
+      "mode": "0644",
+      "sha256": "fa39b97fb959f14b65a7c78aaa59ec807f21734cd48a5c272b7d9d44466e189f",
+      "from": "files/THIRD_PARTY_LICENSES"
+    }
+  ],
+  "units": [
+    {
+      "name": "rtsp-viewer.service",
+      "from": "units/rtsp-viewer.service"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "rtsp-viewer.service",
+      "target": "multi-user.target"
+    }
+  ],
+  "recmgr": [],
+  "restart": [
+    "rtsp-viewer.service"
+  ],
+  "mguHmi": [
+    "ID8"
+  ],
+  "requires": {
+    "mgu-render": "0.6.11"
+  },
+  "mguNeeds": [
+    "renderer"
+  ]
+}

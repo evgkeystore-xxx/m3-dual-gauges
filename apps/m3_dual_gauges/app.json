@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.9.0",
+  "version": "0.9.4",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: Dodatkowe, 18 grafiki LIVE, odwracalny test map/widget ID8.",
+  "description": "Virtual Screens: M Drivetrain, rzeczywiste odczyty napędu i wykres 30 sekund.",
   "mguHmi": [
     "ID8"
   ],
@@ -12,7 +12,9 @@
   "requires": {
     "mgu-deploy": "0.7.5",
     "mgu-render": "0.6.21",
-    "m3-suite-diagnostics": "1.0.0"
+    "m3-suite-diagnostics": "1.0.0",
+    "cluster-render": "0.11.8",
+    "m3-virtual-widget": "1.0.0"
   },
   "uninstallable": true
 }

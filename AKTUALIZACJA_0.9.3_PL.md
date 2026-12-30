@@ -1,0 +1,6 @@
+# Virtual Screens 0.9.3 / Pops Controller 3.4.27
+- Dodatkowe → HUD: Wybierz na liczniku lub Pokaż na HUD (jeśli target dostępny). Warstwa nie wyłączna, ustępująca BMW, wyłącznie na postoju z bieżącą telemetrią. Automatyczne zwolnienie po utracie danych, wyjściu, odrzuceniu lub niepotwierdzeniu HUD. W razie błędu Debug.
+- Odczyt: VehicleInformation.statusGearboxDrive, DataPowerTrain2, MDrive.controlDisplayMSystems, FES.statusDSCSwitchHMI, Vehicle2.statusLightStatus; enumy nazwane i znane numery, bez zgadywania. Różne API subskrypcji, ograniczone ponawianie getterów.
+- Pakiet cluster-render 0.11.8 i m3-virtual-widget 1.0.0 pozostają dołączone; pełny panel ID8 nieobsługiwany. Nie potwierdzono fizycznego HUD na tym samochodzie.
+- Pops Controller pozostaje 3.4.27. Źródło fabrycznej kamery LIVE dla auta bez Surround View oraz RTT Base/Sport nadal niepotwierdzone. RTSP dla własnej kamery IP to oddzielne rozwiązanie, nie źródło OEM.
+- Odniesienia interoperacyjności: https://github.com/Paget96/Paget96-Garage/tree/develop/apps/p96_hud ; https://github.com/basckak/boost/tree/main/apps/warm_boost ; https://github.com/grabandrey/m-drive-control . Implementacja własna, bez kopiowania grafik i kodu z projektów.

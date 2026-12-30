@@ -1,0 +1,27 @@
+{
+  "id": "m3-virtual-widget",
+  "kind": "tool",
+  "version": "1.0.0",
+  "title": "Virtual Screens - widget KOMBI",
+  "description": "Dedykowany widget licznika ID8. Bez wymuszania fokusu ani zmiany fabrycznych kontrolek.",
+  "mguHmi": [
+    "ID8"
+  ],
+  "requires": {
+    "cluster-render": "0.11.8"
+  },
+  "uninstallable": true,
+  "files": [
+    {
+      "path": "cluster-render.d/m3virtual.conf",
+      "mode": "0644",
+      "from": "cluster-render.d/m3virtual.conf"
+    }
+  ],
+  "units": [],
+  "enable": [],
+  "recmgr": [
+    "m3-virtual-widget"
+  ],
+  "restart": []
+}

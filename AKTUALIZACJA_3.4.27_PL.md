@@ -1,0 +1,18 @@
+# Virtual Screens 0.9.2 / Pops Controller 3.4.27
+
+## Instalacja
+Wgraj katalog repozytorium i aktualizuj Virtual Screens oraz Pops Controller w MGU Store, tak jak dotychczas. W tym katalogu znajduje się niezmieniony oficjalny pakiet cluster-render 0.11.8. Store ma go rozwiązać z tego samego katalogu jako zależność Virtual Screens, a następnie zainstalować m3-virtual-widget 1.0.0. Nie trzeba dodawać osobnego źródła, o ile instalator korzysta z nowego katalogu. Zależności mgu-deploy, mgu-render i m3-suite-diagnostics pozostają jak wcześniej. Pracuj na postoju. Po instalacji uruchom ponownie MGU normalnym sposobem; nie zatrzymuj ręcznie usługi cluster-render w ID8.
+
+Wybierz dowolny z 18 schematów w Dodatkowe. W aplikacji następuje wysłanie warstwy do własnego widgetu „Virtual Screens” (target m3virtual). Następnie wybierz widget w menu zawartości licznika BMW, jeśli nie jest wybrany. Status oczekiwania nie oznacza aktywnego obrazu; dopiero potwierdzenie shown to sygnał faktycznej prezentacji. Jednocześnie wyświetlany jest jeden wybrany schemat. Widget, nie pełna wymiana KOMBI, z zachowaniem normalnych kontrolek. Style HUD, nawigacja i informacje są również dostępne w tym własnym widgecie, nie przejmują fizycznego HUD, prowadzenia po trasie ani ostrzeżeń. Przywróć fabryczne usuwa warstwę. Na ruch, zmianę aplikacji lub zanik świeżego odczytu prędkości warstwa zwalnia zasób. Nie wprowadzano automatycznego wymuszania fokusu.
+W razie braku widgetu po restarcie odczytaj Debug w 5 kolumnach. ID widgetu 43204983, scene 0x4d47550000e3 wybrano z zakresu wskazanego przez autora; kolizja z innym dodatkiem powoduje pominięcie konfiguracji przez cluster-render. Nie modyfikuj ID fabrycznych.
+
+## Kamera LIVE
+Nowy m3-camera-bridge jest zależnością Pops Controller, instaluje plik /var/opt/m3-camera-bridge/current/rear-live.js (bez dodatkowej usługi sieciowej). To odbiornik rzeczywistych klatek I420 o wymiarach 640x360; nie udaje sterownika kamery BMW. Oryginalna droga z autoryzowanego dekodera na MGU nadal działa. Alternatywnie komputer z FFmpeg i autoryzowanym dostępem SSH do MGU może przekazać obraz z własnej kamery IP/RTSP. Przykład wykonywany na komputerze z uprawnieniami do obu urządzeń (Bash, zmienne REAR_CAMERA_RTSP oraz MGU_SSH_TARGET podane lokalnie, np. użytkownik@adres):
+    ffmpeg -i "$REAR_CAMERA_RTSP" -an -vf scale=640:360,fps=10 -pix_fmt yuv420p -f rawvideo pipe:1 | ssh -T "$MGU_SSH_TARGET" 'POPS_CAMERA_SOURCE=external node /var/opt/m3-camera-bridge/current/rear-live.js'
+Wymaga istniejącego bezpiecznego dostępu SSH, uprawnionego źródła, prawa zapisu do /dev/shm i obsługi protokołu wideo przez mgu-render. Nie przyznaje nowych uprawnień, nie otwiera portu, UI rozróżnia „LIVE ZEWN.”. Podgląd wyłącznie na postoju. Własne źródło nie rozwiązuje braku rzeczywistego dekodera kamery OEM. Z dostępnych źródeł nie wynika potwierdzony publiczny eksport klatek LIVE z tylnej kamery w G80 z samą kamerą tylną; Turn View dotyczy innych konfiguracji i nie jest potwierdzonym zamiennikiem. Nie modyfikowano AVB, uprawnień BMW ani ECU.
+
+## Pochodzenie, wersje
+Pakiet cluster-render jest oryginalnym artefaktem upstream, SHA-256 4d95e0bb3ab99484125a48a2a26bc2c3d69b6b5550221427707f3a75bebe5afd, zgodnym z katalogiem wydawcy oraz dostarczonym źródłem (commit 8a1842e370d435195004c6c781c17611a5e21576). Kod odpowiadający binarnemu pakietowi, licencje i instrukcje kompilacji są w third-party/cluster-render-0.11.8-source. Nie dołączono patchy Maps on cluster.
+Źródło: https://github.com/robertnisipeanu/idrive-apps/releases
+Kamera: https://github.com/IterioDev/car-apps oraz https://github.com/DSOGH/apps
+Nie przeprowadzono prób na samochodzie.
