@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.9.5",
+  "version": "0.9.7",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: M Drivetrain, dane LIVE oraz status dostępności regulacji VTG i GHAS.",
+  "description": "Virtual Screens: kontrolki Light, paliwo, dodatki i QR do pełnego debug.",
   "mguHmi": [
     "ID8"
   ],
@@ -12,9 +12,10 @@
   "requires": {
     "mgu-deploy": "0.7.5",
     "mgu-render": "0.6.21",
-    "m3-suite-diagnostics": "1.0.0",
+    "m3-suite-diagnostics": "1.1.0",
     "cluster-render": "0.11.8",
     "m3-virtual-widget": "1.0.0"
   },
-  "uninstallable": true
+  "uninstallable": true,
+  "autostart": true
 }

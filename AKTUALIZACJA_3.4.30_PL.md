@@ -1,0 +1,2 @@
+# Pops Controller 3.4.30
+Ustawienia → Oświetlenie → Otwórz. Odczyt stanu lamp przez Vehicle2.statusLightStatus; brak potwierdzonego polecenia sterującego, więc Włącz/Wyłącz pozostają nieaktywne. Debug 5 kolumn pokazuje rzeczywiste pola i dostępność interfejsu. Brak danych nie jest traktowany jako wyłączenie. Nie zapisuje do BDC ani nie uruchamia testów elementów wykonawczych. Kamera i Virtual Screens pozostają bez zmian.

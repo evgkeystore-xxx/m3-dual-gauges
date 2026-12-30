@@ -1,9 +1,9 @@
 {
   "kind": "tool",
   "id": "m3-suite-diagnostics",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "M3 Suite Diagnostics",
-  "description": "Lokalny panel pelnych bledow/startu trzech aplikacji. Port 8471. Tylko odczyt; bez ECU/flash.",
+  "description": "Lokalne raporty diagnostyczne i indywidualne kody QR z Copy all.",
   "optional": false,
   "uninstallable": true,
   "mguHmi": [
