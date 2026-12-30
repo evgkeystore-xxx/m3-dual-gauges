@@ -30,9 +30,9 @@
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.20",
+      "version": "3.4.23",
       "title": "Pops Controller",
-      "description": "Pops Controller: nowe logo, menu klap 3D i diagnostyka RTT / kamery.",
+      "description": "Pops Controller: Auto klap, osobny ekran konfiguracji i szybki odczyt RPM.",
       "mguHmi": [
         "ID8"
       ],
@@ -49,10 +49,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.20.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.20.tgz",
-        "size": 5267823,
-        "sha256": "8a5b0eef6d3eae3f803d9ec3a2cb3a8f8949fed70d9fb1abd57ae5bf01a12486"
+        "name": "ks_pops_controller@3.4.23.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.23.tgz",
+        "size": 5456164,
+        "sha256": "11b8af1cf8a98a34e967ece4e01db2254057dfd2559160d12ba3ca701e694e53"
       }
     },
     {
