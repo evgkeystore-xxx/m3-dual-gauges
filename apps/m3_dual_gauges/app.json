@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.8.5",
+  "version": "0.9.0",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: Turbine i Dynamic Ring, wybór ekranów, odczyt danych i diagnostyka panelu ID8.",
+  "description": "Virtual Screens: Dodatkowe, 18 grafiki LIVE, odwracalny test map/widget ID8.",
   "mguHmi": [
     "ID8"
   ],

@@ -1,8 +1,8 @@
 {
   "id": "ks_pops_controller",
-  "version": "3.4.23",
+  "version": "3.4.25",
   "title": "Pops Controller",
-  "description": "Pops Controller: Auto klap, osobny ekran konfiguracji, szybki odczyt RPM.",
+  "description": "Pops Controller: własny odbiornik tylnego obrazu LIVE MGVF, diagnostyka źródła i zachowane funkcje RTT oraz Auto klap.",
   "mguHmi": [
     "ID8"
   ],
