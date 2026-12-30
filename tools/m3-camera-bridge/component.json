@@ -1,9 +1,9 @@
 {
   "id": "m3-camera-bridge",
   "kind": "tool",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Pops Camera Bridge",
-  "description": "Wejście autoryzowanych klatek I420 z dekodera. Nie zmienia dostępu do kamery BMW.",
+  "description": "Odbiór aktywnego kanału Rear BMW AVB z zainstalowanego dekodera Turn View. Bez wymuszania trybu kamery.",
   "mguHmi": [
     "ID8"
   ],
@@ -16,12 +16,29 @@
       "path": "rear-live.js",
       "mode": "0644",
       "from": "rear-live.js"
+    },
+    {
+      "path": "oem-rear-service.js",
+      "mode": "0644",
+      "from": "oem-rear-service.js"
     }
   ],
-  "units": [],
-  "enable": [],
+  "units": [
+    {
+      "name": "pops-oem-rear.service",
+      "from": "pops-oem-rear.service"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "pops-oem-rear.service",
+      "target": "multi-user.target"
+    }
+  ],
   "recmgr": [
     "m3-camera-bridge"
   ],
-  "restart": []
+  "restart": [
+    "pops-oem-rear.service"
+  ]
 }

@@ -1,0 +1,16 @@
+[Unit]
+Description=Pops Controller passive rear-camera decoder
+After=local-fs.target ufipc_daemon.service avbstreamhandler.service
+[Service]
+Type=simple
+User=root
+Group=root
+RuntimeDirectory=pops-oem-rear
+RuntimeDirectoryMode=0755
+ExecStart=/usr/bin/node /var/opt/m3-camera-bridge/current/oem-rear-service.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=5
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

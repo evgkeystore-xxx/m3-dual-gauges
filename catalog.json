@@ -3,9 +3,9 @@
   "components": [
     {
       "id": "m3_dual_gauges",
-      "version": "0.9.4",
+      "version": "0.9.5",
       "title": "Virtual Screens",
-      "description": "Virtual Screens: M Drivetrain, rzeczywiste odczyty napędu i wykres 30 sekund.",
+      "description": "Virtual Screens: M Drivetrain, dane LIVE oraz status dostępności regulacji VTG i GHAS.",
       "mguHmi": [
         "ID8"
       ],
@@ -24,17 +24,17 @@
       "build": "unit",
       "icon": "apps/m3_dual_gauges/icon.png",
       "artifact": {
-        "name": "m3_dual_gauges@0.9.4.tgz",
-        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.4.tgz",
-        "size": 5434305,
-        "sha256": "7fc0ee506b2bf10a2b805c8b5e9f5e302748a98e5a289fdd28828fde72838d40"
+        "name": "m3_dual_gauges@0.9.5.tgz",
+        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.5.tgz",
+        "size": 5434835,
+        "sha256": "4f2b3129a2b5d45b095d55d97b2a183fa051ea0c78882975aec175e69103f38a"
       }
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.28",
+      "version": "3.4.29",
       "title": "Pops Controller",
-      "description": "Pops Controller: kamera RTSP H.264, konfiguracja adresu i odbiornik Intel Media SDK.",
+      "description": "Pops Controller: automatyczne wykrywanie aktywnego kanału tylnej kamery BMW AVB; odbiornik OEM Rear.",
       "mguHmi": [
         "ID8"
       ],
@@ -45,7 +45,7 @@
         "mgu-deploy": "0.7.5",
         "mgu-render": "0.6.21",
         "m3-suite-diagnostics": "1.0.0",
-        "m3-camera-bridge": "1.0.0",
+        "m3-camera-bridge": "1.1.0",
         "rtsp-viewer": "0.1.21",
         "mgu-uplink": "0.7.0"
       },
@@ -54,10 +54,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.28.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.28.tgz",
-        "size": 5461671,
-        "sha256": "460e91fe136241d40c57af6ad2a7b0e7b5a50b278462141d9a4ebc3e6026dcda"
+        "name": "ks_pops_controller@3.4.29.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.29.tgz",
+        "size": 5463396,
+        "sha256": "a7746dcc5fc991bd351caf997e609241fae0d1c3c798224f5e5839ec1d426ec7"
       },
       "mguInternet": true
     },
@@ -254,9 +254,9 @@
     {
       "id": "m3-camera-bridge",
       "kind": "tool",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": "Pops Camera Bridge",
-      "description": "Wejście autoryzowanych klatek I420 z dekodera. Nie zmienia dostępu do kamery BMW.",
+      "description": "Odbiór aktywnego kanału Rear BMW AVB z zainstalowanego dekodera Turn View. Bez wymuszania trybu kamery.",
       "mguHmi": [
         "ID8"
       ],
@@ -265,10 +265,10 @@
       },
       "uninstallable": true,
       "artifact": {
-        "name": "m3-camera-bridge@1.0.0.tgz",
-        "url": "packages/m3-camera-bridge@1.0.0.tgz",
-        "size": 1395,
-        "sha256": "07613e7012b73ee37c4fd82e0d0e64109cfe72c6d1b1d212b5519d70c747d409"
+        "name": "m3-camera-bridge@1.1.0.tgz",
+        "url": "packages/m3-camera-bridge@1.1.0.tgz",
+        "size": 3586,
+        "sha256": "265d823788c73e3f8a4ab61f2202c1cdebfbfe5f31f2460b813d30b49ae602e4"
       }
     },
     {

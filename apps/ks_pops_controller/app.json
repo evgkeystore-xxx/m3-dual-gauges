@@ -1,8 +1,8 @@
 {
   "id": "ks_pops_controller",
-  "version": "3.4.28",
+  "version": "3.4.29",
   "title": "Pops Controller",
-  "description": "Pops Controller: kamera RTSP H.264, konfiguracja adresu i odbiornik Intel Media SDK.",
+  "description": "Pops Controller: automatyczne wykrywanie aktywnego kanału tylnej kamery BMW AVB; odbiornik OEM Rear.",
   "mguHmi": [
     "ID8"
   ],
@@ -13,7 +13,7 @@
     "mgu-deploy": "0.7.5",
     "mgu-render": "0.6.21",
     "m3-suite-diagnostics": "1.0.0",
-    "m3-camera-bridge": "1.0.0",
+    "m3-camera-bridge": "1.1.0",
     "rtsp-viewer": "0.1.21",
     "mgu-uplink": "0.7.0"
   },

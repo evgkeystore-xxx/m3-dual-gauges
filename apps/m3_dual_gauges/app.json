@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: M Drivetrain, rzeczywiste odczyty napędu i wykres 30 sekund.",
+  "description": "Virtual Screens: M Drivetrain, dane LIVE oraz status dostępności regulacji VTG i GHAS.",
   "mguHmi": [
     "ID8"
   ],
