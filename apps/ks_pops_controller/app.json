@@ -1,8 +1,8 @@
 {
   "id": "ks_pops_controller",
-  "version": "3.4.33",
+  "version": "3.5.0",
   "title": "Pops Controller",
-  "description": "Pops Controller: szybki Auto klap, ponawianie odczytu i QR z Wi-Fi.",
+  "description": "Pops Controller: nowe przewijane ustawienia, przewodnik wymiany klockow, komunikaty i DTC.",
   "mguHmi": [
     "ID8"
   ],

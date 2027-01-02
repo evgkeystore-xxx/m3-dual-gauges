@@ -3,9 +3,9 @@
   "components": [
     {
       "id": "m3_dual_gauges",
-      "version": "0.9.8",
+      "version": "1.0.0",
       "title": "Virtual Screens",
-      "description": "Virtual Screens: zgodnosc instalatora ID8, diagnostyka QR, HUD i dodatkowe widoki.",
+      "description": "Virtual Screens: 7 nowych motywow panelu, widget licznika, konfigurowalne pola, HUD.",
       "mguHmi": [
         "ID8"
       ],
@@ -24,17 +24,17 @@
       "build": "unit",
       "icon": "apps/m3_dual_gauges/icon.png",
       "artifact": {
-        "name": "m3_dual_gauges@0.9.8.tgz",
-        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.8.tgz",
-        "size": 5448963,
-        "sha256": "fdbc2d9f00e0aa8d53f9b89f86fab955fe7c3a95144d8b8bfb2f01b7772ee712"
+        "name": "m3_dual_gauges@1.0.0.tgz",
+        "url": "apps/m3_dual_gauges/m3_dual_gauges@1.0.0.tgz",
+        "size": 5463254,
+        "sha256": "e76039954e131521f4d870d4c28d8caaf2f9d9d2b81f880498371d4f36019b88"
       }
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.33",
+      "version": "3.5.0",
       "title": "Pops Controller",
-      "description": "Pops Controller: szybki Auto klap, ponawianie odczytu i QR z Wi-Fi.",
+      "description": "Pops Controller: nowe przewijane ustawienia, przewodnik wymiany klockow, komunikaty i DTC.",
       "mguHmi": [
         "ID8"
       ],
@@ -53,10 +53,10 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.33.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.33.tgz",
-        "size": 5480510,
-        "sha256": "4716a1c12da1f2993db8c68b3c35d67559e044d7502517dbff3c6d422257442f"
+        "name": "ks_pops_controller@3.5.0.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.5.0.tgz",
+        "size": 5491433,
+        "sha256": "a9815379232e04fc43fa930448db32f9a9a9346cdb711439fd04e3f2a7fcc41a"
       },
       "mguInternet": true
     },

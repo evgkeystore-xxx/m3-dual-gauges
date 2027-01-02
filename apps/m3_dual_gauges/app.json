@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.9.8",
+  "version": "1.0.0",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: zgodnosc instalatora ID8, diagnostyka QR, HUD i dodatkowe widoki.",
+  "description": "Virtual Screens: 7 nowych motywow panelu, widget licznika, konfigurowalne pola, HUD.",
   "mguHmi": [
     "ID8"
   ],
