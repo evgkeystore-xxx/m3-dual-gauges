@@ -1,8 +1,8 @@
 {
   "id": "m3_dual_gauges",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "title": "Virtual Screens",
-  "description": "Virtual Screens: kontrolki Light, paliwo, dodatki i QR do pełnego debug.",
+  "description": "Virtual Screens: zgodnosc instalatora ID8, diagnostyka QR, HUD i dodatkowe widoki.",
   "mguHmi": [
     "ID8"
   ],
@@ -12,10 +12,9 @@
   "requires": {
     "mgu-deploy": "0.7.5",
     "mgu-render": "0.6.21",
-    "m3-suite-diagnostics": "1.1.0",
+    "m3-suite-diagnostics": "1.2.0",
     "cluster-render": "0.11.8",
     "m3-virtual-widget": "1.0.0"
   },
-  "uninstallable": true,
-  "autostart": true
+  "uninstallable": true
 }

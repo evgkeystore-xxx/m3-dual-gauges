@@ -3,9 +3,9 @@
   "components": [
     {
       "id": "m3_dual_gauges",
-      "version": "0.9.7",
+      "version": "0.9.8",
       "title": "Virtual Screens",
-      "description": "Virtual Screens: kontrolki Light, paliwo, dodatki i QR do pełnego debug.",
+      "description": "Virtual Screens: zgodnosc instalatora ID8, diagnostyka QR, HUD i dodatkowe widoki.",
       "mguHmi": [
         "ID8"
       ],
@@ -15,7 +15,7 @@
       "requires": {
         "mgu-deploy": "0.7.5",
         "mgu-render": "0.6.21",
-        "m3-suite-diagnostics": "1.1.0",
+        "m3-suite-diagnostics": "1.2.0",
         "cluster-render": "0.11.8",
         "m3-virtual-widget": "1.0.0"
       },
@@ -24,18 +24,17 @@
       "build": "unit",
       "icon": "apps/m3_dual_gauges/icon.png",
       "artifact": {
-        "name": "m3_dual_gauges@0.9.7.tgz",
-        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.7.tgz",
-        "size": 5454798,
-        "sha256": "4a5b84c100690911f193715fe60bf3b36796bbfae2f7bab0fbf4877d2f906f35"
-      },
-      "autostart": true
+        "name": "m3_dual_gauges@0.9.8.tgz",
+        "url": "apps/m3_dual_gauges/m3_dual_gauges@0.9.8.tgz",
+        "size": 5448963,
+        "sha256": "fdbc2d9f00e0aa8d53f9b89f86fab955fe7c3a95144d8b8bfb2f01b7772ee712"
+      }
     },
     {
       "id": "ks_pops_controller",
-      "version": "3.4.32",
+      "version": "3.4.33",
       "title": "Pops Controller",
-      "description": "Pops Controller: automatyczne źródło OEM Rear, diagnostyka RTT z QR.",
+      "description": "Pops Controller: szybki Auto klap, ponawianie odczytu i QR z Wi-Fi.",
       "mguHmi": [
         "ID8"
       ],
@@ -45,7 +44,7 @@
       "requires": {
         "mgu-deploy": "0.7.5",
         "mgu-render": "0.6.21",
-        "m3-suite-diagnostics": "1.1.0",
+        "m3-suite-diagnostics": "1.2.0",
         "m3-camera-bridge": "1.3.0",
         "mgu-uplink": "0.7.0"
       },
@@ -54,29 +53,29 @@
       "build": "unit",
       "icon": "apps/ks_pops_controller/icon.png",
       "artifact": {
-        "name": "ks_pops_controller@3.4.32.tgz",
-        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.32.tgz",
-        "size": 5483439,
-        "sha256": "0305503b21aaa7bea1b33495e40256e28484988cfe294736c0ac9234696e86e2"
+        "name": "ks_pops_controller@3.4.33.tgz",
+        "url": "apps/ks_pops_controller/ks_pops_controller@3.4.33.tgz",
+        "size": 5480510,
+        "sha256": "4716a1c12da1f2993db8c68b3c35d67559e044d7502517dbff3c6d422257442f"
       },
       "mguInternet": true
     },
     {
       "id": "m3-suite-diagnostics",
       "kind": "tool",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "title": "M3 Suite Diagnostics",
-      "description": "Lokalne raporty diagnostyczne i indywidualne kody QR z Copy all.",
+      "description": "Raporty QR, status Wi-Fi i tymczasowy dostęp lokalny; bez zapisów ECU.",
       "mguHmi": [
         "ID8"
       ],
       "optional": false,
       "uninstallable": true,
       "artifact": {
-        "name": "m3-suite-diagnostics@1.1.0.tgz",
-        "url": "packages/m3-suite-diagnostics@1.1.0.tgz",
-        "size": 6825,
-        "sha256": "752519f8262e216a00e562a8995447bad53a8b4f96ad21cb0e3d8ee4958ec718"
+        "name": "m3-suite-diagnostics@1.2.0.tgz",
+        "url": "packages/m3-suite-diagnostics@1.2.0.tgz",
+        "size": 9203,
+        "sha256": "db6193cb49de00a9dfa999b452df088112bbe5d239260c7b0a391c2bd86e4868"
       }
     },
     {

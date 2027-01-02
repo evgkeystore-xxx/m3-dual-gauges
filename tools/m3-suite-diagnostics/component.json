@@ -1,9 +1,9 @@
 {
   "kind": "tool",
   "id": "m3-suite-diagnostics",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "M3 Suite Diagnostics",
-  "description": "Lokalne raporty diagnostyczne i indywidualne kody QR z Copy all.",
+  "description": "Raporty QR, status Wi-Fi i tymczasowy dostęp lokalny; bez zapisów ECU.",
   "optional": false,
   "uninstallable": true,
   "mguHmi": [
@@ -18,6 +18,11 @@
     {
       "path": "index.html",
       "from": "index.html",
+      "mode": "0644"
+    },
+    {
+      "path": "network.js",
+      "from": "network.js",
       "mode": "0644"
     }
   ],
